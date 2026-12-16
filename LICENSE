@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+---
+Attribution and Port Notice:
+Original Alloy Forgery (code and assets): Copyright (c) 2021 glisco, Noaaan,
+LordDeatHunter, Blodhgarm (Wisp Forest) - https://github.com/wisp-forest/alloy-forgery
+Unofficial NeoForge 1.21.1 port modifications (2026-11-12, updated 2026-12-16):
+Copyright (c) 2026 sanufsoiii - https://github.com/sanufsoiii/alloy-forgery-neoforge
+(licensed under MIT).

@@ -7,7 +7,9 @@ issueTrackerURL="https://github.com/sanufsoiii/alloy-forgery-neoforge/issues"
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
+displayURL="https://github.com/sanufsoiii/alloy-forgery-neoforge"
 authors="${mod_authors}"
+credits="Original mod by glisco, Noaaan, LordDeatHunter, Blodhgarm (Wisp Forest)"
 logoFile="assets/alloy_forgery/icon.png"
 description='''${mod_description}'''
 

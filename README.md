@@ -45,5 +45,5 @@ This is an **unofficial** port. Please **do not** report its bugs to glisco, Noa
 
 - Alloy Forgery was created by **glisco, Noaaan, LordDeatHunter and Blodhgarm (Wisp Forest)**: https://github.com/wisp-forest/alloy-forgery. All gameplay design, art, sounds and names belong to them.
 - This port is not affiliated with or endorsed by the original author.
-- Code: **MIT**, same as the original code (see `LICENSE`).
+- Code and assets: **MIT**, same as the original repository (Copyright (c) 2021 glisco, Noaaan, LordDeatHunter, Blodhgarm / Wisp Forest; NeoForge 1.21.1 port modifications 2026-11-12, updated 2026-12-16 by `sanufsoiii`; see `LICENSE`).
 - Folder `_excluded/` keeps original Fabric-only code (data generators, integrations with mods that have no NeoForge 1.21.1 version) for reference; it is not compiled.
