@@ -52,7 +52,7 @@ public record OutputData(Integer count, DataComponentPatch components, @Nullable
     });
 
     public OutputData {
-        if (items != null && defaultTag == null) {
+        if (items != null && defaultTag == null && outputItem == null) {
             throw new InvalidOutputDataException("Priority-based recipes must declare a 'default' tag");
         } else if(outputItem == null && defaultTag == null){
             throw new InvalidOutputDataException("No output for the given recipe was found!");
@@ -60,7 +60,7 @@ public record OutputData(Integer count, DataComponentPatch components, @Nullable
     }
 
     public boolean prioritisedOutput() {
-        return items != null;
+        return items != null && defaultTag != null;
     }
 
     public static class InvalidOutputDataException extends IllegalArgumentException {

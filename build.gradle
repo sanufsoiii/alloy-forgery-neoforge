@@ -72,6 +72,8 @@ sourceSets.main.resources.srcDir 'src/main/generated'
 repositories {
     maven { name = 'WispForest (owo-lib)'; url = 'https://maven.wispforest.io/releases' }
     maven { name = 'Sinytra (forgified-fabric-api, needed by owo-lib-neoforge)'; url = 'https://maven.su5ed.dev/releases' }
+    maven { name = 'Shedaniel (REI)'; url = 'https://maven.shedaniel.me/' }
+    maven { name = 'TerraformersMC (EMI)'; url = 'https://maven.terraformersmc.com/' }
     mavenCentral()
 }
 
@@ -80,6 +82,10 @@ dependencies {
     implementation "io.wispforest:owo-lib-neoforge:${owo_version}"
     annotationProcessor "io.wispforest:owo-lib-neoforge:${owo_version}"
     owoInterfaceInjection "io.wispforest:owo-lib-neoforge:${owo_version}"
+
+    // Optional recipe-viewer integrations, compile-only (absent at runtime is fine).
+    compileOnly "dev.emi:emi-neoforge:${emi_version}"
+    compileOnly "me.shedaniel:RoughlyEnoughItems-api-neoforge:${rei_version}"
 }
 
 var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
